@@ -66,7 +66,7 @@ npx cypress run
 │   ├── support
 │   │   ├── e2e.js
 │   │   └── commands.js
-├── cypress.config.js        # ou cypress.config.mjs / cypress.config.ts
+├── cypress.config.js       
 ├── package.json
 └── README.md
 ```
